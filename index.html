@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Helper</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Study Helper</h1>
+
+    <p class="text">
+      Simple website to organize study time before exams
+    </p>
+
+    <!-- Timer -->
+    <div class="box">
+
+      <h2>Study Timer</h2>
+
+      <div id="timer">
+        25:00
+      </div>
+
+      <button onclick="startTimer()">
+        Start
+      </button>
+
+      <button onclick="resetTimer()">
+        Reset
+      </button>
+
+    </div>
+
+    <!-- Tasks -->
+    <div class="box">
+
+      <h2>Tasks</h2>
+
+      <input type="text"
+             id="taskInput"
+             placeholder="Enter task">
+
+      <button onclick="addTask()">
+        Add Task
+      </button>
+
+      <ul id="taskList"></ul>
+
+      <p id="doneText">
+        Completed Tasks: 0
+      </p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
